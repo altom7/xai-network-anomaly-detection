@@ -1,0 +1,949 @@
+record_id,actual_label,attack_probability,uncertainty_std,probability_p05,probability_p95,predicted_attack,priority,triage_reason,recommended_action
+9056,1,0.9999903,4.6562436e-05,0.9999845,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21043,1,0.9999882,2.2976426e-05,0.9999592,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19358,1,0.9999646,6.6949426e-05,0.99979675,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19921,1,0.9999617,0.000113854396,0.9998899,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3494,1,0.99996156,8.031168e-05,0.9998296,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12230,1,0.99996114,5.3132346e-05,0.9998933,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14315,1,0.9999605,5.3028587e-05,0.999854,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17169,1,0.9999584,8.078708e-05,0.9997941,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8178,1,0.9999565,6.748365e-05,0.9997947,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5293,1,0.999955,9.5692114e-05,0.99973446,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5851,1,0.99995357,8.53545e-05,0.9997727,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21154,1,0.99995345,9.71343e-05,0.9998106,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4663,1,0.9999533,7.360159e-05,0.9997758,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13929,1,0.999953,9.812299e-05,0.99972254,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21833,1,0.99995244,0.00019183091,0.99986356,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18750,1,0.99995196,0.0001172789,0.99982685,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24647,1,0.99995047,0.00014731762,0.9997986,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5799,1,0.9999493,0.00013128672,0.99986035,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23707,1,0.99994814,8.7910186e-05,0.9998378,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24159,1,0.99994814,7.92717e-05,0.9997943,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3709,1,0.9999478,6.937747e-05,0.9998282,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12884,1,0.99994624,6.5516404e-05,0.99979824,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12618,1,0.9999453,7.478912e-05,0.99976087,0.9999968,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18731,1,0.9999447,0.00012772558,0.9998377,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6400,1,0.99994355,0.0001760189,0.9998429,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24625,1,0.99994344,9.115187e-05,0.9998174,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22699,1,0.9999426,8.592588e-05,0.99983567,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6928,1,0.99994177,8.308902e-05,0.9997716,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15024,1,0.9999414,0.00016413724,0.9996883,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5620,1,0.9999407,9.800696e-05,0.99971235,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9285,1,0.9999405,0.000119252734,0.9998567,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10612,1,0.99994,0.00015184813,0.9996418,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8496,1,0.9999398,8.123328e-05,0.99975884,0.99999845,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7960,1,0.9999395,9.127383e-05,0.9997182,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19933,1,0.999939,0.00010118687,0.99970084,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2793,1,0.9999386,0.00011617013,0.9997397,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9317,1,0.99993855,0.00010997849,0.99978393,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17739,1,0.99993837,0.00012292126,0.99966514,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17983,1,0.99993783,0.00014684943,0.99966407,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20439,1,0.9999377,0.00022362513,0.9999,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+834,1,0.99993724,0.0001069989,0.99965984,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9275,1,0.99993676,0.00010418631,0.9996992,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11208,1,0.9999367,9.9635996e-05,0.99972045,0.9999961,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20585,1,0.9999367,0.000114785296,0.99965423,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13057,1,0.9999361,0.00018200511,0.9998884,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4512,1,0.999936,0.0001464706,0.9997595,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2594,1,0.99993575,0.00017089107,0.9997359,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+550,1,0.9999351,0.000110004046,0.9996743,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24528,1,0.99993443,0.00013065765,0.9997664,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6983,1,0.9999338,0.00011283264,0.99965763,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14916,1,0.99993324,0.000118235264,0.9996678,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13284,1,0.999933,0.00014259644,0.9996344,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16641,1,0.9999319,0.00010256193,0.9996902,0.99999654,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18733,1,0.9999316,0.000121814934,0.99973565,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17337,1,0.9999314,0.00015407766,0.9997031,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10469,1,0.9999311,0.00014608029,0.99971974,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11174,1,0.9999302,0.00011909151,0.9997105,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4021,1,0.99993014,0.0001078872,0.9996928,0.9999984,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4211,1,0.99993014,0.00019410468,0.9996823,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6936,1,0.99992925,0.0001217775,0.99964654,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22373,1,0.99992925,0.0001512173,0.99975324,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6453,1,0.99992865,0.00013091962,0.9996997,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11408,1,0.9999284,0.00013211709,0.99960643,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21062,1,0.9999284,0.00015250366,0.99958533,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10403,1,0.9999281,0.00010803903,0.99969566,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7895,1,0.9999275,0.00016973529,0.99978614,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8582,1,0.9999268,0.0001587244,0.99965906,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15598,1,0.9999267,0.00013418091,0.99969375,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20478,1,0.999926,0.00016655705,0.99957,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9071,1,0.99992573,0.00019373735,0.999477,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16060,1,0.9999254,0.0001621239,0.99979764,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12350,1,0.9999244,0.00016086896,0.999706,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23626,1,0.99992406,0.00021756323,0.9995075,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16566,1,0.99992394,0.00016356366,0.9995574,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20392,1,0.9999231,0.00013561195,0.99969393,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7534,1,0.999923,0.0001463984,0.99963796,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21222,1,0.9999227,0.00011294199,0.9996846,0.9999984,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18154,1,0.99992234,0.00014995236,0.9995107,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21478,1,0.9999209,0.00022527738,0.9997612,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6997,1,0.9999208,0.0001200928,0.99964935,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8660,1,0.9999204,0.00014341786,0.9995767,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1370,1,0.99991965,0.00018560518,0.99956185,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6696,1,0.99991935,0.00016273338,0.9995736,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24482,1,0.9999193,0.00025230594,0.9997252,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12479,1,0.99991894,0.00020655483,0.9996237,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3841,1,0.99991804,0.0002133733,0.99944156,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10103,1,0.9999179,0.00023696522,0.9997396,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17889,1,0.99991745,0.00027620204,0.9998056,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9386,1,0.9999174,0.00013430255,0.9996427,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5552,1,0.9999171,0.00018703821,0.999645,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1883,1,0.99991673,0.00022628145,0.9993703,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15878,1,0.9999166,0.00018016952,0.999728,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9753,1,0.9999161,0.00012287893,0.9996709,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24758,1,0.9999161,0.00025187223,0.99974966,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15716,1,0.99991596,0.00020873743,0.9996216,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4286,1,0.9999147,0.00012672039,0.9996501,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2823,1,0.9999144,0.00019264972,0.99940467,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17212,1,0.9999142,0.0001481683,0.9995539,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21445,1,0.99991405,0.00015312241,0.99957496,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21746,1,0.9999138,0.00012539518,0.9996188,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4360,1,0.9999133,0.00016313224,0.99972886,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+880,1,0.99991304,0.00015816759,0.9995734,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+425,1,0.9999127,0.0001712689,0.99974,0.999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8007,1,0.9999119,0.00014970386,0.999536,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14700,1,0.9999111,0.00014213064,0.99971277,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22800,1,0.999911,0.0002286591,0.9997343,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11870,1,0.99991035,0.00016630132,0.9997155,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16494,1,0.99991,0.00015286835,0.99955565,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14129,1,0.99990976,0.0001991507,0.999501,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17679,1,0.99990964,0.00018420325,0.99953073,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21432,1,0.99990916,0.0001645422,0.99956197,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12419,1,0.9999091,0.00018527008,0.9995401,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10683,1,0.99990904,0.00014437675,0.9996229,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16082,1,0.99990904,0.00011186604,0.9996602,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4643,1,0.99990857,0.00016302185,0.99947554,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7727,1,0.9999083,0.00019384087,0.9994761,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6144,1,0.9999082,0.00026575685,0.99965113,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6363,1,0.9999082,0.00019939581,0.99958766,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16594,1,0.9999082,0.0001518118,0.9996684,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8851,1,0.9999077,0.00026537693,0.999471,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21694,1,0.99990726,0.00023033426,0.99966425,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4827,1,0.99990565,0.00024495614,0.99947244,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9564,1,0.99990505,0.0003691761,0.99980277,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18937,1,0.9999047,0.00013919656,0.99962294,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17594,1,0.99990463,0.00015956625,0.9995645,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10801,1,0.99990404,0.00019590266,0.9994637,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8503,1,0.99990386,0.00031870056,0.99970806,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24543,1,0.99990356,0.00017270957,0.9996128,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12321,1,0.99990267,0.00023594454,0.99961317,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24020,1,0.9999025,0.00022629356,0.9995784,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16224,1,0.9999024,0.0001703723,0.99956495,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5434,1,0.9999023,0.00013990447,0.99958843,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18883,1,0.9999023,0.0002257659,0.9993877,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9482,1,0.99990207,0.00027676628,0.99952227,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+25079,1,0.99990207,0.00028981792,0.99976206,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21414,1,0.9999019,0.00022704469,0.9996693,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1231,1,0.99990165,0.00021491911,0.99947155,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1264,1,0.9999011,0.00017404162,0.9996128,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21366,1,0.99990004,0.00016398837,0.99960136,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20235,1,0.9998999,0.0002008611,0.99946046,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24427,1,0.9998999,0.00014967856,0.9995395,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9237,1,0.99989784,0.00023036751,0.9997126,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7428,1,0.99989766,0.00016080539,0.9995335,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18047,1,0.9998973,0.00017362421,0.99947596,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5422,1,0.99989665,0.0002503022,0.99956524,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11489,1,0.99989647,0.00022723999,0.99931246,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24236,1,0.9998961,0.00018788948,0.9995079,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3011,1,0.99989486,0.00013065973,0.99962294,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19964,1,0.99989486,0.00023078907,0.9994235,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+535,1,0.999894,0.00025101786,0.9993204,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8032,1,0.99989396,0.00025534665,0.99956954,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18312,1,0.9998935,0.00024871874,0.99965346,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9628,1,0.99989206,0.00023716954,0.9994195,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9441,1,0.9998905,0.00026675794,0.9993726,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15151,1,0.9998904,0.00023731592,0.9995431,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6913,1,0.9998896,0.00030220975,0.99963135,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14646,1,0.99988824,0.00025101413,0.9993729,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7669,1,0.999888,0.00028201932,0.99957335,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3132,1,0.99988765,0.0002430561,0.9995494,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11143,1,0.9998872,0.00016847446,0.99952894,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3558,1,0.9998868,0.00023137302,0.9993586,0.9999983,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8124,1,0.9998868,0.0002737884,0.9992916,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8632,1,0.99988675,0.00015889126,0.9995214,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8407,1,0.99988633,0.0002255037,0.9993281,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14674,1,0.99988574,0.00025332838,0.99934644,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21010,1,0.9998856,0.00030961135,0.9996581,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22743,1,0.99988526,0.00041727227,0.9997077,0.99999845,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1173,1,0.99988514,0.00026365253,0.99951357,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15231,1,0.99988514,0.0002805209,0.9994523,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7190,1,0.99988484,0.0002464386,0.99937767,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10387,1,0.9998846,0.00027161176,0.99961466,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13528,1,0.99988455,0.00024107588,0.99962515,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10134,1,0.9998845,0.00021020758,0.99970007,0.9999984,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18660,1,0.9998844,0.0002801256,0.9993091,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11417,1,0.999884,0.00019870565,0.9996506,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18516,1,0.9998836,0.00023517727,0.9995498,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5628,1,0.9998816,0.0002985111,0.9993352,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3662,1,0.9998815,0.00044408985,0.9996789,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19425,1,0.99988145,0.0003576679,0.9996575,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9385,1,0.9998806,0.00021336821,0.9994236,0.99999744,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22975,1,0.99988014,0.0001617741,0.9994944,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12159,1,0.9998801,0.00026227348,0.99958366,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11438,1,0.99987984,0.0003465941,0.99936384,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3721,1,0.99987954,0.00024085499,0.99952716,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13718,1,0.999879,0.00022761262,0.9993466,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4348,1,0.9998787,0.00023823947,0.999522,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4669,1,0.9998782,0.00022802239,0.99955326,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6971,1,0.99987817,0.00038956242,0.999639,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9608,1,0.99987805,0.00030596476,0.99941194,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4093,1,0.99987787,0.00020863333,0.9995428,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5565,1,0.9998777,0.0002756455,0.99948764,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3060,1,0.9998763,0.00021765378,0.9994331,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8360,1,0.9998761,0.00024564218,0.99932736,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16134,1,0.99987584,0.00020787164,0.9995284,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7574,1,0.99987525,0.00032197946,0.9994279,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19878,1,0.99987406,0.00030604543,0.99901474,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5220,1,0.9998738,0.00031482943,0.99961334,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10859,1,0.99987286,0.00034156168,0.9997348,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22803,1,0.99987245,0.00025083713,0.99957407,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12939,1,0.9998724,0.00033798922,0.999403,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6786,1,0.9998722,0.00031089416,0.99940336,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4065,1,0.9998717,0.00033059492,0.999424,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16704,1,0.9998712,0.00027689413,0.99914926,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+394,1,0.99987084,0.00036667098,0.9996409,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14089,1,0.99987054,0.00022083172,0.9994591,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20140,1,0.9998704,0.00026613657,0.99934703,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23157,1,0.99987036,0.00019315143,0.99946094,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23237,1,0.99986994,0.00022791923,0.9996248,0.99999416,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9527,1,0.99986976,0.0002950964,0.99938554,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+657,1,0.99986964,0.00024331085,0.9993908,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2427,1,0.9998695,0.0003226755,0.99951273,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2690,1,0.99986947,0.00030958874,0.99927336,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10693,1,0.9998693,0.0003803663,0.999477,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18472,1,0.9998693,0.0003973633,0.99962026,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3248,1,0.999868,0.00031330576,0.9993491,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14034,1,0.99986756,0.00036649732,0.9994531,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16586,1,0.99986714,0.0003440973,0.99945307,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12111,1,0.9998664,0.00024260554,0.9994395,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13068,1,0.9998661,0.000348604,0.9995888,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20546,1,0.99986607,0.000248487,0.9992734,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18724,1,0.9998658,0.00026079375,0.99944,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15815,1,0.99986535,0.00040637818,0.999049,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13478,1,0.9998648,0.0004992286,0.9996802,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22067,1,0.99986434,0.0003775932,0.99968696,0.9999981,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18859,1,0.9998642,0.00025495558,0.99942243,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17738,1,0.9998639,0.0004517298,0.9996337,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3593,1,0.9998635,0.00044226495,0.9990856,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15643,1,0.99986327,0.0002787266,0.99935496,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20421,1,0.99986243,0.00038993682,0.9993334,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9638,1,0.9998624,0.00028677552,0.99946654,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8176,1,0.999861,0.00038680143,0.99927723,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14451,1,0.9998609,0.0003116519,0.99938226,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2912,1,0.99985766,0.00023799785,0.9993324,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9771,1,0.9998576,0.00034021356,0.9990562,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12039,1,0.99985737,0.00031436866,0.99938667,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14212,1,0.9998573,0.00025344655,0.9992925,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+230,1,0.99985725,0.00029165365,0.9992659,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13767,1,0.99985623,0.00036483258,0.9991017,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5511,1,0.9998562,0.0004389232,0.99941725,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2724,1,0.999856,0.0003765734,0.99915934,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14912,1,0.9998558,0.0002731189,0.99933726,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10896,1,0.9998554,0.00025974953,0.99927354,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14948,1,0.9998553,0.0005178694,0.99960846,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14632,1,0.9998551,0.00023825905,0.9992889,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20735,1,0.99985504,0.00052412524,0.9997299,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21995,1,0.9998546,0.00039715442,0.99923056,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8754,1,0.9998543,0.00033617087,0.9992625,0.99999833,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18409,1,0.9998534,0.00022993314,0.9995061,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23732,1,0.9998526,0.0002883922,0.99937946,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16554,1,0.99985254,0.00035345883,0.99943966,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+581,1,0.99985176,0.0005108687,0.9997039,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18158,1,0.9998516,0.00029544934,0.9992616,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5119,1,0.9998515,0.0002449986,0.9993238,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7029,1,0.99985135,0.00039194897,0.9993391,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4662,1,0.9998511,0.0003656135,0.99932384,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13917,1,0.9998509,0.00021354549,0.9994502,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6784,1,0.9998504,0.00034359164,0.9994659,0.9999972,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23802,1,0.9998502,0.00022460482,0.99932486,0.9999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5564,1,0.9998499,0.00024663538,0.99919903,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1219,1,0.9998494,0.00050442,0.9989294,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6394,1,0.99984914,0.00044687928,0.9992839,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7202,1,0.999849,0.00026975482,0.9992715,0.999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20477,1,0.99984723,0.0004058957,0.99957,0.99999785,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15682,1,0.9998468,0.00040366285,0.99949354,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11428,1,0.9998461,0.00031609472,0.9989468,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+668,1,0.99984604,0.0002613181,0.9992531,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2694,1,0.9998455,0.00064592727,0.99970174,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12729,1,0.99984527,0.00036378208,0.999106,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10428,1,0.9998445,0.00035144255,0.99936604,0.9999969,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15726,1,0.99984294,0.0004055436,0.99947447,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19435,1,0.99984294,0.00049815327,0.9995011,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9578,1,0.9998424,0.00035544633,0.9989227,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1429,1,0.99984205,0.00034626186,0.9992143,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10210,1,0.99984187,0.00034384482,0.99927974,0.9999982,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8434,1,0.9998417,0.00038966967,0.9991031,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5638,1,0.9998416,0.00070476905,0.9998499,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20283,1,0.9998415,0.00058479747,0.99946344,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20814,1,0.99984056,0.00032934968,0.9994741,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3131,1,0.9998404,0.00041590756,0.99933237,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+462,1,0.9998403,0.0003496505,0.9991763,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9705,1,0.9998403,0.00045873958,0.9995217,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11627,1,0.99984014,0.00038235312,0.99891144,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21184,1,0.9998399,0.0003884148,0.99921894,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13403,1,0.9998396,0.00050776417,0.9995582,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19920,1,0.9998396,0.00051086006,0.999646,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1155,1,0.99983907,0.000370477,0.99922127,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23400,1,0.9998377,0.0005573747,0.9994849,0.999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24512,1,0.9998376,0.000457813,0.9992868,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4480,1,0.99983734,0.00030626578,0.99910945,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20417,1,0.99983543,0.00039681236,0.9989603,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+526,1,0.99983525,0.00028256708,0.9992714,0.99999535,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24547,1,0.9998344,0.00045934503,0.99891424,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17598,1,0.99983394,0.00033644354,0.9990264,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+28,1,0.9998335,0.00045932524,0.99933803,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19777,1,0.9998334,0.00032193217,0.9994503,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18130,1,0.999833,0.00057728565,0.9995002,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14333,1,0.99983215,0.0004672277,0.9994032,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10842,1,0.9998312,0.00060613634,0.99956715,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1289,1,0.99983114,0.00027921403,0.99912846,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7897,1,0.99983114,0.0006375639,0.9992731,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15224,1,0.9998311,0.0005396197,0.9994946,0.9999984,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4657,1,0.99983054,0.00033838925,0.9991129,0.99999785,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12649,1,0.99983054,0.00062559615,0.99972713,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1122,1,0.9998301,0.000361958,0.9989634,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16605,1,0.9998297,0.00035809333,0.99913234,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18854,1,0.9998297,0.0004873644,0.999398,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22729,1,0.99982953,0.00050358195,0.99937904,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+958,1,0.99982905,0.00037685072,0.999351,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14860,1,0.9998283,0.0005978973,0.9993623,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3887,1,0.9998282,0.0004249418,0.99945503,0.9999978,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8662,1,0.9998282,0.0003289516,0.9993516,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13671,1,0.9998277,0.00038248452,0.9989803,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22059,1,0.9998275,0.00028601688,0.99914926,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23588,1,0.99982685,0.00044610415,0.9989543,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24486,1,0.9998265,0.00044149833,0.99892265,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4510,1,0.99982554,0.0006049559,0.99965364,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3970,1,0.9998255,0.00041602994,0.99883246,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7051,1,0.9998249,0.00035612495,0.99898416,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20669,1,0.9998238,0.00048680842,0.9994485,0.99999845,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10102,1,0.9998233,0.0003724926,0.9990007,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4505,1,0.9998232,0.00044768912,0.99926853,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15597,1,0.9998227,0.00032365817,0.99909914,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16260,1,0.99982154,0.0003453318,0.99900657,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20840,1,0.9998214,0.00044164632,0.99930483,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18868,1,0.99982125,0.00042622408,0.9990364,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7500,1,0.99982107,0.00042674842,0.9990821,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5474,1,0.99981993,0.00046906306,0.99939024,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2251,1,0.99981904,0.00041057065,0.99886006,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10296,1,0.999819,0.00047122414,0.99891484,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3643,1,0.9998189,0.00033352588,0.9991832,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16423,1,0.9998187,0.00039845787,0.99889845,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3380,1,0.99981815,0.00049363833,0.99871105,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8222,1,0.99981815,0.0004318648,0.99883133,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23523,1,0.9998181,0.00038475564,0.9992419,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14926,1,0.9998179,0.00049960613,0.9989059,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7908,1,0.99981713,0.00041921387,0.99916327,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1179,1,0.99981576,0.00056856027,0.9997056,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22654,1,0.99981517,0.00046688746,0.9991955,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9922,1,0.99981457,0.0005907413,0.9992344,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18337,1,0.99981385,0.00051631755,0.99925876,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11733,1,0.9998138,0.00041236292,0.9989042,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15641,1,0.9998138,0.0006417823,0.9992312,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+840,1,0.99981314,0.0005791314,0.9996086,0.9999975,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9426,1,0.9998127,0.0004227344,0.999436,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7475,1,0.99981236,0.00042571925,0.9987931,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19888,1,0.99981207,0.0007238022,0.9995438,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14249,1,0.99981177,0.00061139924,0.9995063,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6797,1,0.99981153,0.0004832696,0.99933463,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19188,1,0.99981135,0.00051142275,0.9988095,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22560,1,0.9998091,0.00033230026,0.9992885,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5562,1,0.9998082,0.0007337343,0.9997053,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+73,1,0.99980813,0.0008593676,0.9998576,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8354,1,0.9998081,0.00066946115,0.9995448,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24144,1,0.9998078,0.00035522218,0.99909055,0.99999785,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3001,1,0.99980736,0.0004942458,0.99882233,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2795,1,0.9998063,0.00073289964,0.99948215,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+674,1,0.99980545,0.0004456655,0.99895805,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13847,1,0.9998054,0.00056312105,0.99891,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6653,1,0.99980533,0.00063139433,0.99926656,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+141,1,0.9998045,0.0006422965,0.99936616,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4585,1,0.9998035,0.0005804228,0.99908036,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24938,1,0.9998029,0.00058006874,0.9992142,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18849,1,0.99980277,0.00063286134,0.9993152,0.9999983,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+210,1,0.99980074,0.00060366996,0.998777,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22819,1,0.9997994,0.00034208884,0.9993334,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17633,1,0.9997991,0.0004201524,0.9988631,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8394,1,0.9997988,0.00066791126,0.99898994,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21444,1,0.99979836,0.00062570843,0.9992429,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10040,1,0.9997981,0.00035053096,0.99898285,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+284,1,0.99979746,0.000630294,0.99948615,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6300,1,0.99979633,0.0006601824,0.99938697,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1167,1,0.999796,0.00055416767,0.9986025,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5614,1,0.999796,0.0004974802,0.9991052,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7800,1,0.9997948,0.00047586713,0.99914753,0.99999785,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18608,1,0.99979454,0.00037264777,0.99904686,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7231,1,0.9997943,0.00075897074,0.99949884,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24704,1,0.9997939,0.000843771,0.99970424,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16463,1,0.99979234,0.00047427588,0.99845004,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6803,1,0.9997917,0.00040128766,0.99879754,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9867,1,0.9997913,0.0007438075,0.99958855,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3446,1,0.9997912,0.00032744548,0.99907887,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10365,1,0.9997911,0.00060081494,0.99872905,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17989,1,0.9997909,0.00036800574,0.99896675,0.9999937,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22396,1,0.99978983,0.0006145604,0.99904436,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24669,1,0.99978983,0.0005756411,0.99905777,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23236,1,0.9997889,0.00032316992,0.99907804,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16016,1,0.9997888,0.00039288308,0.999034,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22642,1,0.9997887,0.0005242253,0.99924,0.999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21793,1,0.9997882,0.0006417171,0.99947643,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2707,1,0.9997879,0.00040688677,0.99923056,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1470,1,0.99978775,0.0005643234,0.9991892,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9992,1,0.99978775,0.00054088613,0.998302,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5559,1,0.9997877,0.0005339549,0.9988938,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10786,1,0.9997869,0.0005130198,0.99863553,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13225,1,0.9997844,0.00045207876,0.9991185,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6120,1,0.99978346,0.00068287627,0.999269,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9078,1,0.9997833,0.0004415247,0.9991664,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15912,1,0.9997826,0.0005450798,0.9987118,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3969,1,0.9997825,0.00050234084,0.9984305,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11874,1,0.99978137,0.0005120258,0.9988378,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20810,1,0.99978125,0.00080686767,0.9996835,0.9999979,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17176,1,0.99978095,0.00034289376,0.9990365,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13133,1,0.99978083,0.0007020111,0.99902034,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14653,1,0.9997803,0.0005893332,0.9990611,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7569,1,0.99977857,0.00044860775,0.99900824,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2909,1,0.9997779,0.0008993262,0.9995214,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24166,1,0.9997778,0.0006973588,0.9989852,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16659,1,0.99977773,0.0005280686,0.9989406,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13968,1,0.9997777,0.00044661283,0.9991225,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10183,1,0.9997776,0.0004262796,0.9988538,0.99999803,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1094,1,0.99977726,0.0006210365,0.99932164,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2446,1,0.9997763,0.0006405554,0.9989953,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7760,1,0.99977505,0.0008589679,0.99924105,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12034,1,0.99977434,0.00049015816,0.99895716,0.9999975,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4489,1,0.9997709,0.0008412817,0.9993854,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14160,1,0.9997691,0.0008140759,0.9995072,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16756,1,0.999768,0.00048396128,0.9990388,0.99999803,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5130,1,0.9997675,0.0007649354,0.99899286,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24650,1,0.9997675,0.0006465414,0.9986889,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6103,1,0.99976647,0.0004516685,0.99895644,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17711,1,0.9997662,0.0005425886,0.9984455,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15847,1,0.9997658,0.0006998079,0.99896306,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7328,1,0.99976563,0.00051926024,0.9985248,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7694,1,0.99976534,0.00089396624,0.999654,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2955,1,0.9997652,0.00037566325,0.99905646,0.9999983,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19577,1,0.9997652,0.00060402893,0.99870396,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12186,1,0.9997647,0.0010034041,0.9996889,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24633,1,0.999764,0.00049852266,0.9985876,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24842,1,0.9997629,0.000531304,0.99848336,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17142,1,0.9997624,0.00069454504,0.99859947,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21565,1,0.99976236,0.00072026387,0.99902165,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22620,1,0.99976087,0.00047428714,0.9988121,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23196,1,0.9997606,0.0006561826,0.9986127,0.9999951,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12746,1,0.9997604,0.00062099757,0.99845505,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2231,1,0.9997602,0.00057151244,0.9984203,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3675,1,0.99976003,0.000934443,0.99950236,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13617,1,0.99975985,0.00088252686,0.9995722,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6146,1,0.9997593,0.00088552665,0.99946636,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7342,1,0.999759,0.0007334731,0.99923205,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23423,1,0.9997579,0.00065673393,0.9988712,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19601,1,0.999756,0.00077111507,0.998904,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8789,1,0.9997559,0.0006735408,0.9990228,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10372,1,0.9997556,0.00065791194,0.99862397,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23136,1,0.99975455,0.00048074362,0.9989658,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16591,1,0.9997534,0.00045766882,0.9990939,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23225,1,0.999753,0.0006283593,0.99875456,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18710,1,0.9997527,0.00092057727,0.9994134,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23372,1,0.99975216,0.0006895736,0.9988901,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+626,1,0.9997521,0.00054932246,0.9989324,0.9999969,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13869,1,0.99975103,0.00062225986,0.99902916,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21391,1,0.99975055,0.00050938205,0.99889016,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2939,1,0.99974847,0.00075888174,0.9989685,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4938,1,0.99974823,0.0006487853,0.99881977,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21817,1,0.99974793,0.0005322316,0.99898666,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20194,1,0.9997478,0.00047010428,0.99887615,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1205,1,0.99974746,0.00066108676,0.9985932,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3947,1,0.99974686,0.0006851675,0.9990374,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18805,1,0.99974614,0.0006260746,0.99846995,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4296,1,0.99974537,0.000694715,0.9987292,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24707,1,0.9997429,0.00061088183,0.99863666,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8952,1,0.99973994,0.0007397287,0.99875385,0.9999978,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3157,1,0.9997398,0.0011097944,0.9995323,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2126,1,0.99973965,0.00052685593,0.99869627,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1606,1,0.9997394,0.0006025365,0.9988566,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+821,1,0.9997375,0.00062116375,0.9990455,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3197,1,0.99973685,0.00053245126,0.9989848,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19559,1,0.99973595,0.0009750188,0.9991029,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18999,1,0.9997358,0.000731016,0.998638,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20403,1,0.99973553,0.0006427629,0.9989387,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24401,1,0.9997355,0.0010196812,0.99959624,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9611,1,0.9997336,0.0007821671,0.99867004,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19580,1,0.9997323,0.00062111934,0.99819565,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8574,1,0.9997322,0.00060222426,0.9990828,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24599,1,0.99973214,0.00074358564,0.9977435,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2842,1,0.999731,0.00048674768,0.99869436,0.9999983,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1104,1,0.99972934,0.0006042354,0.99862546,0.9999955,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3155,1,0.99972916,0.00051956455,0.99862313,0.9999977,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18064,1,0.99972737,0.0006818159,0.9987662,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4174,1,0.9997269,0.0007929138,0.99858606,0.9999981,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17930,1,0.99972636,0.00053559494,0.9984286,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18565,1,0.99972594,0.0007166221,0.99854755,0.9999961,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2635,1,0.9997251,0.0008480713,0.999364,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2609,1,0.999724,0.0008126485,0.9991286,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7300,1,0.9997204,0.00072989817,0.99876404,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13499,1,0.99972,0.0007932818,0.99900323,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21142,1,0.99971753,0.00072015903,0.9983243,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10904,1,0.9997164,0.0006561015,0.9986715,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24603,1,0.99971586,0.00058810326,0.99865663,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23861,1,0.9997158,0.00076088385,0.9979915,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24782,1,0.9997155,0.0007496544,0.99813485,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+485,1,0.9997152,0.0008066879,0.9980902,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10289,1,0.9997138,0.0011091618,0.9992423,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11910,1,0.99971306,0.0005792923,0.9982209,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22769,1,0.9997126,0.0011338724,0.9992828,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7223,1,0.99971175,0.00067361456,0.99837357,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6115,1,0.99971163,0.0007892513,0.998692,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15830,1,0.9997113,0.00092474534,0.9993773,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6977,1,0.99971,0.00050887273,0.99863046,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20597,1,0.99970955,0.0008041716,0.99831814,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18862,1,0.9997088,0.0011043175,0.999424,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12285,1,0.99970794,0.0008395578,0.99813426,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21630,1,0.99970615,0.00048220324,0.99877626,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15959,1,0.99970555,0.00081239775,0.99835217,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23331,1,0.9997053,0.00052713096,0.9985862,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9541,1,0.9997045,0.0012221942,0.9996988,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5382,1,0.99970365,0.00088918186,0.9987468,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23518,1,0.9997028,0.0011076712,0.99921215,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11084,1,0.99970174,0.00091841305,0.9990136,0.9999978,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6261,1,0.9997004,0.0005806513,0.9983384,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23282,1,0.9996982,0.001450781,0.9997079,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6972,1,0.9996975,0.0010478727,0.9991182,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17207,1,0.9996973,0.00091945316,0.9984811,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5745,1,0.99969727,0.0008157329,0.99841034,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16254,1,0.99969715,0.001488729,0.9997703,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2592,1,0.99969697,0.0011987407,0.99935913,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4292,1,0.99969673,0.0011759073,0.9991393,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4937,1,0.99969566,0.00046354174,0.9986789,0.99999744,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14845,1,0.9996938,0.00043455808,0.9987439,0.999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18412,1,0.99969304,0.0012306058,0.99954784,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24155,1,0.99969155,0.0006973979,0.99793047,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12610,1,0.9996899,0.0006952695,0.99861485,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19551,1,0.99968857,0.0009771894,0.9983975,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23890,1,0.99968845,0.0011861252,0.99886435,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9513,1,0.9996882,0.00078507175,0.9986243,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7434,1,0.999687,0.0005655667,0.9983718,0.9999957,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15464,1,0.99968565,0.0009784066,0.9984625,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23069,1,0.99968565,0.00095569587,0.99821955,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4231,1,0.9996853,0.0011673509,0.999181,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11295,1,0.99968445,0.0009657353,0.9989163,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15345,1,0.99968404,0.0011984427,0.999037,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13176,1,0.9996837,0.0010369696,0.9993213,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16576,1,0.9996823,0.0009208251,0.99889463,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2401,1,0.99967986,0.00096327177,0.9984092,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10021,1,0.99967885,0.0008573622,0.9976964,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20244,1,0.9996783,0.00097273814,0.9982786,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+85,1,0.9996771,0.0009939133,0.99856895,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23656,1,0.9996757,0.0008647523,0.9985408,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20940,1,0.9996736,0.0010837716,0.99912286,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16775,1,0.9996732,0.0009716424,0.9976101,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19316,1,0.99967164,0.0007880229,0.99890965,0.9999982,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3109,1,0.9996716,0.0013769713,0.9993238,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17205,1,0.9996678,0.0007229274,0.9986109,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19771,1,0.9996677,0.0010159737,0.9988091,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6687,1,0.9996674,0.001007952,0.99879915,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11163,1,0.9996664,0.0011763987,0.99817437,0.9999982,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22225,1,0.9996636,0.0013945716,0.9993799,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16652,1,0.9996623,0.0012191173,0.99897236,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14690,1,0.9996576,0.0012163409,0.9988991,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7632,1,0.9996555,0.0009772509,0.99795616,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4581,1,0.9996553,0.0012737542,0.99871236,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11009,1,0.99965304,0.00070434326,0.9982641,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24828,1,0.9996489,0.0010050223,0.99833083,0.99999744,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16883,1,0.9996469,0.0012017505,0.9993819,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15387,1,0.999645,0.0007803108,0.9983946,0.9999978,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24592,1,0.9996447,0.0009046213,0.9975342,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14738,1,0.99964416,0.0007881428,0.99833137,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17173,1,0.9996431,0.0011029135,0.99825335,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19907,1,0.9996429,0.0012387258,0.99893785,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17516,1,0.99964124,0.0008540669,0.99917376,0.9999898,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23434,1,0.99963725,0.001199213,0.9980514,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3723,1,0.99963677,0.0008391571,0.997578,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5859,1,0.9996343,0.0011669495,0.99920255,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+276,1,0.99963176,0.0008660007,0.99871117,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17787,1,0.99963164,0.0010852349,0.9979774,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11302,1,0.99962777,0.00080911396,0.9986849,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16004,1,0.99962604,0.0012844458,0.9992993,0.9999948,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18341,1,0.9996236,0.000680485,0.99837285,0.9999904,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2967,1,0.9996229,0.0016552767,0.99937165,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10184,1,0.9996223,0.00087859546,0.997093,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8832,1,0.9996222,0.0007399828,0.99828225,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7816,1,0.99962115,0.001240704,0.99880344,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6104,1,0.99961966,0.0015749265,0.99950653,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5740,1,0.99961877,0.0014549977,0.99882364,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20053,1,0.99961644,0.0010980269,0.99852484,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1847,1,0.9996164,0.0015218408,0.99872667,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19140,1,0.99961483,0.0014651339,0.9992512,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10352,1,0.9996148,0.0008871184,0.99807996,0.999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7008,1,0.9996146,0.0010850116,0.99754816,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21233,1,0.9996135,0.0015929905,0.99926746,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+37,1,0.9996109,0.000660516,0.9984394,0.99998707,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22833,1,0.99961007,0.0012183407,0.99888027,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22263,1,0.99961,0.00089991896,0.9982638,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6967,1,0.9996091,0.00087075867,0.99801797,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4320,1,0.9996053,0.0017106321,0.999245,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14729,1,0.99960333,0.0014788535,0.99868876,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14173,1,0.99960303,0.0008365667,0.9980997,0.99999684,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+893,1,0.9996021,0.0016549171,0.99938625,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3663,1,0.9996015,0.00080404803,0.9976433,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11883,1,0.99960023,0.0009897265,0.99824154,0.9999907,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14707,1,0.99959695,0.00076011807,0.9983258,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11053,1,0.99959093,0.0016743673,0.9990952,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13765,1,0.9995817,0.0013187453,0.9981913,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15983,1,0.99957657,0.0010091286,0.99755156,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15140,1,0.9995734,0.0016546244,0.9990449,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22302,1,0.9995731,0.0015718763,0.9985708,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12374,1,0.99957156,0.0011934312,0.9977889,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14762,1,0.9995714,0.002056837,0.99972486,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17206,1,0.9995709,0.0009201117,0.9979118,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21082,1,0.9995645,0.0014378469,0.996781,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+492,1,0.99956095,0.0012049588,0.9977103,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4782,1,0.99956024,0.001965397,0.9995563,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3292,1,0.99955994,0.0008554108,0.99767184,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7094,1,0.9995576,0.0009874093,0.99768734,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23813,1,0.99955547,0.0010135801,0.9974524,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18584,1,0.9995524,0.0013808336,0.9974831,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16343,1,0.9995495,0.0011937148,0.99607724,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15334,1,0.99954677,0.0014040739,0.99737865,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15227,1,0.99953943,0.0013293654,0.99791074,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13034,1,0.99953496,0.0010223831,0.99768895,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2616,1,0.9995315,0.0013134895,0.9981728,0.9999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14616,1,0.9995308,0.0015792787,0.9981456,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5161,1,0.9995177,0.0018766804,0.9988864,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5182,1,0.999514,0.001462265,0.99680746,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6754,1,0.9995091,0.00077836646,0.99777246,0.9999913,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+189,1,0.99950063,0.002176821,0.99915254,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2421,1,0.99949723,0.0014113501,0.9972435,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5043,1,0.99949616,0.0015868074,0.997869,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15944,1,0.999492,0.0019534794,0.9988586,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13510,1,0.99949044,0.0019115298,0.99879354,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17556,1,0.99949044,0.00076921645,0.9981921,0.999984,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11738,1,0.9994871,0.0010343887,0.9970142,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15705,1,0.99947995,0.0016890995,0.99834496,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8122,1,0.99947876,0.002053921,0.9991796,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13452,1,0.9994787,0.0013697473,0.99706495,0.99999833,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24207,1,0.9994783,0.00217108,0.9990967,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22119,1,0.99947727,0.0020134798,0.99817085,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17642,1,0.99947476,0.0017313161,0.99781245,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21117,1,0.99947035,0.0021559952,0.9987756,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5555,1,0.99947006,0.0020548494,0.9986947,0.9999983,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22564,1,0.99945635,0.0025202816,0.9997038,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3368,1,0.9994547,0.0012114894,0.99598336,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9302,1,0.99945253,0.00214652,0.9992705,0.9999969,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21410,1,0.9994513,0.00084282696,0.9974517,0.9999974,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2788,1,0.9994469,0.0012626157,0.99632686,0.99999845,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10973,1,0.9994456,0.0014970197,0.9962374,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16814,1,0.9994428,0.0015611982,0.99687684,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20361,1,0.9994414,0.0021450738,0.99834734,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23935,1,0.9994351,0.0017135098,0.9971835,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11592,1,0.9994315,0.0010354514,0.9969807,0.9999866,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11007,1,0.99942786,0.0016476315,0.997157,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19675,1,0.9994138,0.0017805223,0.99787235,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15864,1,0.9994123,0.0017503295,0.99637645,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1293,1,0.99939936,0.002634848,0.99942064,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10981,1,0.9993896,0.0020249449,0.99832636,0.99999505,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20979,1,0.9993868,0.0017675147,0.9952536,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5231,1,0.9993854,0.00245769,0.9979785,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11287,1,0.99938375,0.0017731372,0.99604344,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17567,1,0.99938226,0.0030844703,0.9996023,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6352,1,0.9993799,0.0022258565,0.99789536,0.9999982,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18206,1,0.99937665,0.0026206083,0.99877524,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2945,1,0.99937207,0.0024403632,0.9983386,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23175,1,0.9993636,0.0020184808,0.99598086,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11434,1,0.99936134,0.0024125197,0.9977599,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21402,1,0.9993551,0.0025480406,0.9984733,0.99999803,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11137,1,0.9993528,0.0019797788,0.9978979,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15212,1,0.9993525,0.002499313,0.99706334,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11941,1,0.9993462,0.0022086028,0.9962618,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21200,1,0.99934554,0.0017166367,0.9956438,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11623,1,0.99934494,0.0013939753,0.9966194,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4970,1,0.99934256,0.0016783732,0.99776274,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6666,1,0.99934095,0.0014620364,0.99606186,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6862,1,0.99933857,0.0022956918,0.99732035,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+362,1,0.99933517,0.0025309667,0.9980896,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10626,1,0.99933344,0.0019774435,0.9983501,0.99999046,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21738,1,0.9993264,0.0012856411,0.99713176,0.9999759,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1873,1,0.9993259,0.0024419816,0.99842364,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2684,1,0.99932486,0.0020682309,0.9954902,0.99999833,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10432,1,0.9993236,0.0022453477,0.9972804,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24478,1,0.9992955,0.003272079,0.9990382,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24503,1,0.9992936,0.001992962,0.9972337,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14231,1,0.9992752,0.003458759,0.99956375,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16263,1,0.9992676,0.002763537,0.9977185,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17325,1,0.9992626,0.0019573907,0.99695534,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8856,1,0.9992503,0.0037620536,0.9997405,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18235,1,0.9992477,0.0028473078,0.997708,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18632,1,0.9992439,0.003692666,0.9994107,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9289,1,0.9992429,0.0016060182,0.99501675,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6961,1,0.9992367,0.0021862178,0.99777925,0.9999972,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7020,1,0.99923104,0.0024595805,0.9944338,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13840,1,0.99923015,0.003903785,0.99959373,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2963,1,0.9992075,0.00094049226,0.99701107,0.99996775,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6092,1,0.99920624,0.0021661622,0.9965482,0.99999875,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14984,1,0.9992059,0.0025706543,0.9971127,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7490,1,0.9992055,0.0032058612,0.9963753,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14504,1,0.9991848,0.0016090121,0.99581605,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10680,1,0.9991845,0.0012465507,0.99628335,0.99998826,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13462,1,0.99917775,0.0036976447,0.99896026,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13978,1,0.99916226,0.0034458092,0.99799794,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20333,1,0.9991532,0.0035156794,0.99800014,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16032,1,0.99913734,0.002764009,0.9944667,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16079,1,0.99913734,0.0028428016,0.99544317,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11955,1,0.999137,0.0021075532,0.9935932,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23022,1,0.9991274,0.0020539202,0.9961438,0.9999981,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+926,1,0.9991228,0.004126449,0.99945635,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11258,1,0.9991158,0.0040988787,0.9984738,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13735,1,0.9991076,0.0027549907,0.99298483,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1491,1,0.9990978,0.0034722362,0.9961726,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10689,1,0.9990953,0.0033256065,0.9962037,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23848,1,0.99909365,0.004745244,0.9998101,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23364,1,0.9990814,0.0021760308,0.994654,0.9999794,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24372,1,0.99907327,0.0044613658,0.99901927,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20274,1,0.9990607,0.0027452796,0.9951065,0.99999946,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15441,1,0.999028,0.0015953921,0.997084,0.9999863,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6845,1,0.99902374,0.0025988598,0.99392974,0.999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9068,1,0.99900883,0.004606655,0.9989437,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8766,1,0.99898547,0.0021339362,0.99498504,0.99999386,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3181,1,0.9989854,0.00300074,0.99322784,0.99999714,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8884,1,0.9989716,0.0046792175,0.998755,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18657,1,0.99897003,0.0022739933,0.9932656,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14131,1,0.9989674,0.005172126,0.9993787,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10413,1,0.99892277,0.0056316885,0.9997958,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7696,1,0.998914,0.005513752,0.99965596,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24896,1,0.99890363,0.0043556374,0.9959102,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10188,1,0.99890065,0.0040021907,0.995353,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10149,1,0.99889493,0.00462514,0.9968166,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10333,1,0.9988912,0.0039100237,0.9945913,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17936,1,0.998887,0.0020999152,0.99413174,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4649,1,0.9988636,0.004322427,0.9957088,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3649,1,0.9988585,0.0042642783,0.99497795,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15353,1,0.9988544,0.002650159,0.99206424,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2349,1,0.998853,0.0053797974,0.9990003,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14408,1,0.9988449,0.004394967,0.9946959,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3068,1,0.9988379,0.004735645,0.996319,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17824,1,0.998832,0.005784147,0.99931496,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17391,1,0.9988039,0.0029961609,0.9942938,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16207,1,0.99879825,0.0031331084,0.99705726,0.9999903,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16416,1,0.9987913,0.0048622238,0.99643946,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18732,1,0.9987885,0.0044295285,0.9929409,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3227,1,0.9987582,0.0024352872,0.99449027,0.9999895,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12945,1,0.99872845,0.0053354977,0.9976208,0.99999857,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3309,1,0.99872464,0.0051127817,0.9959819,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+747,1,0.99870294,0.0020349976,0.9939276,0.999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11200,1,0.99869424,0.0045673684,0.9950912,0.99999565,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+316,1,0.9986679,0.003694858,0.9931645,0.9999948,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16777,1,0.9986654,0.0051376256,0.9955434,0.9999991,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+115,1,0.9986256,0.003648207,0.9922755,0.9999944,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10647,1,0.99858123,0.003177334,0.9937123,0.99997044,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16123,1,0.99856126,0.0052638995,0.994739,0.9999992,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8306,1,0.9985602,0.004082847,0.9957421,0.99996346,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23216,1,0.9985597,0.0073090307,0.9991494,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21486,1,0.9985582,0.0049176402,0.9909771,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16720,1,0.9985333,0.0070652273,0.9986569,0.9999988,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7188,1,0.9985305,0.0070376443,0.9985418,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2573,1,0.99850845,0.004439176,0.99271816,0.99999905,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+176,1,0.99848044,0.005270469,0.99191433,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2119,1,0.9984671,0.004567023,0.98835313,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16645,1,0.998416,0.0042595663,0.99340886,0.99996823,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23905,1,0.9983376,0.0064393687,0.9955934,0.9999962,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11038,1,0.9983275,0.0043623317,0.9944333,0.9999567,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8289,1,0.99829614,0.0072691627,0.9965055,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2270,1,0.99827695,0.0035718584,0.9940925,0.999981,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16844,1,0.9982507,0.008911654,0.9992998,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9404,1,0.998244,0.0045569716,0.9880104,0.99999803,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7302,1,0.9982364,0.003950122,0.98856354,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21987,1,0.9982235,0.0032541272,0.9945782,0.99994224,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+672,1,0.99821526,0.0061487155,0.99101406,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19840,1,0.99817264,0.00893702,0.99812806,0.99999815,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+732,1,0.99813616,0.009291262,0.99835277,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3340,1,0.998092,0.005686208,0.9924541,0.9999755,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22663,1,0.9980461,0.0028069036,0.99298525,0.99996054,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4291,1,0.9980363,0.006824662,0.9928289,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+17229,1,0.9980338,0.009760371,0.9980366,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+20464,1,0.99800456,0.006106263,0.9906139,0.99998146,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21519,1,0.9979425,0.006018929,0.98823744,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2498,1,0.9977677,0.011780172,0.99977064,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1352,1,0.99775356,0.0061574066,0.98717624,0.99996394,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6067,1,0.99773365,0.008727081,0.99635214,0.9999947,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12368,1,0.99771494,0.006411179,0.9876173,0.9999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+11250,1,0.9976991,0.010546932,0.9975141,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23526,1,0.9975684,0.006906543,0.98938584,0.99999624,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4665,1,0.9975456,0.0050010714,0.989047,0.99996907,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10611,1,0.99752706,0.0070150546,0.98814577,0.99999833,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3851,1,0.99747247,0.007963026,0.99334645,0.9999859,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23932,1,0.9974609,0.006501476,0.9893426,0.9999989,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9723,1,0.99735796,0.006267351,0.986611,0.99995434,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3091,1,0.9972975,0.010632136,0.98696285,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18874,1,0.9972321,0.012727122,0.9945518,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13404,1,0.9972108,0.013492087,0.99770164,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18049,1,0.99712276,0.010958937,0.99292004,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10919,1,0.99710095,0.005696404,0.9877561,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+13305,1,0.9970942,0.0073805028,0.99303675,0.99997896,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24932,1,0.9970372,0.009091084,0.9819351,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9803,1,0.99700254,0.015172537,0.99807024,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6128,1,0.9968975,0.008059996,0.98825276,0.99996907,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22606,1,0.9968933,0.01435328,0.9941448,0.99999934,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+4195,1,0.9968571,0.008262379,0.98206645,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12980,1,0.996801,0.0056160907,0.9852864,0.9999885,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16322,1,0.9963447,0.0076728417,0.9846647,0.99996036,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+2339,1,0.9963106,0.0169591,0.9935475,0.9999996,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21314,1,0.99621874,0.012025575,0.97269934,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+15891,1,0.9961845,0.011854043,0.9712003,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14748,1,0.9960336,0.006040198,0.98598117,0.99988234,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6314,1,0.99589914,0.015337688,0.98471963,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10093,1,0.99568105,0.022429407,0.9985847,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+3121,1,0.9956194,0.016242422,0.98751867,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10961,1,0.99551356,0.012820833,0.97618866,0.99994665,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+12856,1,0.9954793,0.022304581,0.9966857,0.99999976,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16804,1,0.9952089,0.01861377,0.98465633,0.99999714,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24275,1,0.99517256,0.016886776,0.96840686,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18133,1,0.9951039,0.0147575345,0.9657487,0.99999917,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6240,1,0.9949755,0.025957774,0.9980715,0.9999986,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+307,1,0.9949583,0.0100439,0.97423387,0.99995005,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+47,1,0.99461734,0.019747421,0.9753747,0.99999774,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24582,1,0.99461365,0.019249244,0.97604495,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21687,1,0.99456954,0.02730056,0.9963639,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+18948,1,0.9943952,0.013640804,0.96176267,0.9999997,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+23307,1,0.9939889,0.031696048,0.9989508,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+9480,1,0.9939871,0.030383293,0.9949312,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+19676,1,0.9936733,0.016925702,0.96044266,0.9999954,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5174,1,0.99343455,0.030605994,0.9858666,0.99999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+797,1,0.9930268,0.028547082,0.97341466,0.9999999,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8262,1,0.992932,0.033409335,0.98660904,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+21087,1,0.99288124,0.031311758,0.9851267,0.9999998,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22917,1,0.99281514,0.035054907,0.9935836,0.9999972,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+5446,1,0.9927388,0.037711523,0.9964963,0.9999994,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+7083,1,0.9905204,0.048983973,0.9938099,1.0,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+10371,1,0.9902704,0.040351253,0.96459794,0.9999993,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+8623,1,0.9896597,0.05419772,0.9984507,0.9999995,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+16996,1,0.9885555,0.053508524,0.9829575,0.9999987,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+22932,1,0.98622745,0.014476239,0.9541275,0.99885017,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+6671,1,0.9850232,0.073919185,0.9874982,0.9999985,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+24414,1,0.98395103,0.07313407,0.9712434,0.99999887,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14859,1,0.98352176,0.062822424,0.9124606,0.99998903,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+1276,1,0.97908175,0.110506386,0.9956279,0.99999994,1,P1 - High,High and stable attack prediction; High prediction uncertainty,Review network flows and security logs promptly
+17274,1,0.9763039,0.11429639,0.98184735,0.9999992,1,P1 - High,High and stable attack prediction; High prediction uncertainty,Review network flows and security logs promptly
+14548,1,0.97490233,0.12840946,0.9868774,0.9999988,1,P1 - High,High and stable attack prediction; High prediction uncertainty,Review network flows and security logs promptly
+22057,1,0.9717344,0.09371073,0.8187003,0.99999964,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14605,1,0.96515256,0.16731441,0.95497125,0.99999976,1,P1 - High,High and stable attack prediction; High prediction uncertainty,Review network flows and security logs promptly
+15882,1,0.96273094,0.074437074,0.8690711,0.9970658,1,P1 - High,High and stable attack prediction,Review network flows and security logs promptly
+14412,1,0.9506544,0.11472037,0.72547895,0.9999818,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+7427,1,0.9063001,0.11134661,0.7413701,0.99278516,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+25,0,0.8710085,0.18650714,0.40312633,0.9969001,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+22334,1,0.8649041,0.07008606,0.7223717,0.9549552,1,P2 - Review,Model predicts an attack,Validate suspicious traffic against normal baseline
+16391,1,0.83405524,0.12412205,0.6293389,0.9579797,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+11800,1,0.81520313,0.10235954,0.6373997,0.9474345,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+13569,0,0.81402135,0.23758186,0.32792208,0.99692583,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+292,1,0.80675846,0.119006895,0.55276084,0.94996643,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+3307,1,0.7907673,0.12210832,0.5172639,0.9106697,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+25107,0,0.77056515,0.18804073,0.39901394,0.9801721,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+15119,0,0.7303326,0.130491,0.5230353,0.90614337,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+7747,0,0.72616696,0.15780374,0.4094929,0.92146784,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+23091,1,0.7100347,0.11180971,0.56094044,0.85760254,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+21047,0,0.69351417,0.29042864,0.12809172,0.976947,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+11704,0,0.6876458,0.19049728,0.33105972,0.9313151,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+13127,0,0.67859757,0.10531235,0.5356385,0.83922887,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+19246,0,0.67071456,0.256304,0.19321376,0.97282284,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+18036,0,0.64915085,0.30788904,0.07898113,0.9797724,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+1253,0,0.64775884,0.32749158,0.047238536,0.9868845,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+3040,0,0.6371996,0.26631382,0.036511064,0.947617,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+21203,0,0.629052,0.30955416,0.16083887,0.98060936,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+1719,0,0.60463536,0.1306832,0.40457946,0.80604804,1,P2 - Review,Model predicts an attack; High prediction uncertainty,Manual review of uncertain prediction
+6469,1,0.5758108,0.14190735,0.33212453,0.7809486,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+931,0,0.5671004,0.3313752,0.051431086,0.97722524,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+19871,0,0.55555147,0.36656868,0.04071145,0.9939298,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+2581,1,0.5509157,0.3329812,0.03613274,0.9759326,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+13410,1,0.5378163,0.33573216,0.027947236,0.95358217,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+9365,0,0.5239045,0.32561713,0.054416265,0.93608814,1,P2 - Review,Model predicts an attack; High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+12405,0,0.49029437,0.1382182,0.3146144,0.72252,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+6741,1,0.48964742,0.28373697,0.05646999,0.86439943,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+22112,0,0.47921598,0.14543372,0.2768029,0.708278,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+8899,0,0.4563661,0.276153,0.07713478,0.89316314,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+18383,0,0.44643593,0.15043724,0.20115876,0.66091275,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+9500,0,0.44530785,0.2777095,0.03840608,0.8506284,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+15766,0,0.4262408,0.24290605,0.06864153,0.7802769,0,P2 - Review,High prediction uncertainty; Near classification threshold,Manual review of uncertain prediction
+17772,0,0.38992503,0.20244117,0.14737691,0.7351019,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+11546,1,0.37392458,0.13836172,0.16260284,0.5694971,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+22688,0,0.37034777,0.21778375,0.097945854,0.8196278,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+3743,0,0.35626504,0.30898145,0.008262632,0.8901394,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+22080,0,0.35031107,0.2714726,0.05207133,0.8404669,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12458,0,0.3408611,0.29556245,0.024688145,0.93057984,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+5355,0,0.30567855,0.13433826,0.0947918,0.520586,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+22364,0,0.3043826,0.2953009,0.012980991,0.85089505,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+7867,0,0.3017251,0.29891068,0.010246486,0.868652,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15521,0,0.2929664,0.23492274,0.011040386,0.69991934,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12862,0,0.2797042,0.25011036,0.034662575,0.84346473,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24364,1,0.26650345,0.19812529,0.031054355,0.586059,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24190,1,0.26525065,0.23250064,0.015493076,0.6981253,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+3651,0,0.2437395,0.23869587,0.014265324,0.6490002,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+4110,0,0.23867695,0.20220557,0.010586476,0.57063043,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+17041,0,0.22920431,0.22823206,0.016707579,0.6685585,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+22708,0,0.22916484,0.1222071,0.06874575,0.42436934,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15084,0,0.21839848,0.24488115,0.0072330707,0.78015697,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+6930,0,0.20368277,0.22044139,0.016815191,0.6613813,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+1012,0,0.20345466,0.11369617,0.042995267,0.4101461,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+16650,0,0.19490391,0.12830825,0.034332674,0.42158467,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10798,0,0.18594497,0.16360264,0.022109449,0.46165627,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10671,0,0.18565321,0.23046356,0.0040418277,0.65107304,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24788,0,0.17979881,0.22106364,0.011027422,0.6887991,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+5425,0,0.16871578,0.15252121,0.017122135,0.45621547,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+14035,0,0.16837206,0.21417715,0.010299737,0.70061314,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15927,0,0.16570325,0.16518909,0.012061221,0.47059783,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+21469,0,0.16541676,0.18185489,0.006576661,0.52908593,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10943,0,0.15550838,0.14888032,0.013675033,0.37242877,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+11858,0,0.15290293,0.16582032,0.013237838,0.49165577,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+5084,0,0.14216931,0.106133305,0.039406665,0.3239204,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18126,0,0.13804239,0.1487011,0.030902222,0.4645167,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+22489,0,0.13226919,0.1696634,0.009611933,0.55710423,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+25031,0,0.13192254,0.20165798,0.0036081248,0.6113024,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+16808,0,0.13026662,0.14819106,0.004813868,0.44463074,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+5435,0,0.12618376,0.13787365,0.0039928467,0.3718599,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+7818,0,0.12081881,0.1762264,0.007471673,0.4107349,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+11185,0,0.11600488,0.14302486,0.0036626058,0.38443187,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12183,0,0.111856915,0.12990426,0.006704378,0.3539173,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18767,0,0.1066489,0.13195422,0.004542479,0.365473,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+14189,0,0.102630824,0.14787641,0.0030327407,0.46827152,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+20828,0,0.10048815,0.29946968,3.9872538e-16,0.99848497,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+17721,0,0.09995072,0.16609262,0.0010875489,0.43110117,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+19668,0,0.09799029,0.14646076,0.0020277419,0.35828656,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+23272,0,0.096104264,0.1530009,0.0016746629,0.47116083,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+17571,0,0.093890265,0.15158215,0.0021173928,0.43416476,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12438,0,0.09281888,0.109308004,0.0064671626,0.26263183,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24570,0,0.09259629,0.16273989,0.00075033924,0.30952772,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+4943,0,0.09102513,0.117362596,0.012269001,0.3088338,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18917,0,0.08864268,0.10183205,0.0047177887,0.31207517,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24972,0,0.088317625,0.10962908,0.0020350027,0.29825795,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+16160,0,0.08571211,0.13987738,0.0028682724,0.39668548,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+24311,0,0.084787294,0.13059163,0.0042577065,0.4008006,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+19238,0,0.08357368,0.11823688,0.001339938,0.33870816,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12561,0,0.08316963,0.16573176,0.001730977,0.30206054,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10455,0,0.077251464,0.104025014,0.0045813853,0.32182202,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+8515,0,0.075624384,0.12468694,0.004491441,0.3556562,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+17837,0,0.07184582,0.1477511,6.315265e-05,0.45219257,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+17879,0,0.07181871,0.14892967,0.0008937357,0.2573664,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15514,0,0.069135636,0.14597377,0.0030423373,0.3055253,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+8891,0,0.06595912,0.10919047,0.0016917643,0.22372106,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15423,0,0.06322996,0.10326974,0.0015123183,0.28966174,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+9932,0,0.06135153,0.16297159,0.0009467087,0.31490248,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+21819,0,0.060894992,0.11027883,0.001178071,0.27730072,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10087,0,0.06078938,0.101295,0.0011120095,0.25313884,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+6488,0,0.059793834,0.13817456,4.896072e-05,0.40463617,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18643,0,0.059195034,0.10550147,0.0005477572,0.31991687,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+6190,0,0.057663493,0.17469035,5.258044e-06,0.355032,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+2923,0,0.056271326,0.12767525,0.0007087663,0.3414324,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+15303,0,0.050383937,0.10837157,0.0007459693,0.25006333,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+19495,0,0.048900906,0.16222581,2.7083368e-06,0.19361389,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+5,0,0.048220932,0.15632874,7.4623117e-06,0.24711883,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+12293,0,0.044540662,0.12056665,0.000116373776,0.29780707,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+23631,0,0.04222537,0.119586535,4.6805122e-05,0.2586842,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+19181,0,0.04043958,0.13454376,0.002324648,0.05836073,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+7119,0,0.03809482,0.1203467,0.00011618548,0.14430921,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+23511,0,0.030167885,0.15438908,1.1533826e-06,0.016611103,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18682,0,0.028825283,0.13537805,1.0323617e-05,0.047378786,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+8144,0,0.027904153,0.12541549,3.0650932e-05,0.06706108,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+10304,0,0.02726958,0.14682011,8.857058e-14,7.9673235e-05,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+4778,0,0.027102917,0.10707232,6.990321e-05,0.03608007,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+14921,0,0.026834248,0.12690048,5.2225343e-05,0.031836182,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+14769,0,0.024942493,0.103476495,2.354592e-05,0.03455549,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction
+18976,0,0.021638097,0.109236054,6.8255335e-06,0.01244829,0,P2 - Review,High prediction uncertainty,Manual review of uncertain prediction

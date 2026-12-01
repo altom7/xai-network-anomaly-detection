@@ -1,0 +1,21 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+
+# Backup files
+xai_anomaly_detector_backup.py
+
+# Unnecessary duplicate validation reports
+validation_dedup/mc_dropout_alerts.csv
+validation_dedup/mc_dropout_selected_alerts.csv
+validation_dedup/security_alert_triage.csv
+validation_dedup/*.png
